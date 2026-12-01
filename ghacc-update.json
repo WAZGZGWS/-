@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "0.11",
-  "url": "https://github.com/WAZGZGWS/-/raw/main/ghacc-v0.11.apk",
-  "sha256": "1c246c1bcd4fcd37b56aa832da1d3452ea8eb208c97926e6758de7111f5f8286",
+  "versionCode": 12,
+  "versionName": "0.12",
+  "url": "https://github.com/WAZGZGWS/-/raw/main/ghacc-v0.12.apk",
+  "sha256": "34a1cc872ac3fac98662ce08f9faaac022bb4a93fab06bb013e30eab4b980efc",
   "size": 119654,
-  "changelog": "1. 修好「第 9 个以后的软件永远查不到更新」：现在按最久没查的轮流查\n2. 旧安装包只留最近 3 个，其余连文件一起清掉（开机、下完各清一次）\n3. 输入框空着时主按钮灰掉不可点，不再装成能按\n4. 「装刚下好的」只在真有下好的包时出现；文件已被删的空记录会顺手清掉\n5. 顶部少一行、状态行缩短：同一句承诺不再说三遍",
+  "changelog": "1. 颜色收敛成一套：16 种裸色值（4 个近义灰、4 个近义面板底）合成 9 个语义色\n2. 网页（搜索页 / 说明页）和原生界面共用同一套色，不再各写各的\n3. 界面观感不变，只是以后新加的东西自动跟品牌色一致",
   "date": "2026-12-01"
 }
