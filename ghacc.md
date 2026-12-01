@@ -2,25 +2,34 @@
 
 **一句话**：贴一个 GitHub 链接，它把手机能装的包取下来、下完拉起安装；下之前先说清「这是什么软件、谁做的、有什么风险、怎么装」。
 
-- 当前版本：**0.5（versionCode 5）**
-- 安装包：`ghacc-v0.5.apk`（约 105 KB）
+- 当前版本：**0.7（versionCode 7）**
+- 安装包：`ghacc-v0.7.apk`（约 109 KB）
 - 介绍视频：https://www.bilibili.com/video/BV1bz1RzNEuQ
 - 平台：Android 7.0+（minSdk 24）
+
+## 怎么用
+
+1. 贴一个 GitHub 链接（或从别处分享过来、点「粘贴并识别」）
+2. **搜开源软件**：直接搜 GitHub 上的仓库，按星数排；搜的是开发者仓库，不是应用商店
+3. 下之前一定先弹「下载前，先看一眼」：这是什么、谁做的、有什么风险、怎么装
+4. 下完自动拉起安装器
 
 ## 它不做什么
 
 不装 VPN、不改系统代理、不起后台服务。它只在自己的窗口里干活，手机上别的 App 完全不受影响。
 
+**它也不做 OCR**：别人分享截图过来，它只会教一步——用手机自带的「提取文字」（识屏）把文字复制出来，再点「粘贴并识别」。这样不联网、不上传、比塞一个 12MB 的离线模型更准。
+
 ## 怎么下
 
 ```
-https://github.com/WAZGZGWS/-/raw/main/ghacc-v0.5.apk
+https://github.com/WAZGZGWS/-/raw/main/ghacc-v0.7.apk
 ```
 
 GitHub 打不开就用镜像（同一个包）：
 
 ```
-https://gh-proxy.com/https://github.com/WAZGZGWS/-/raw/main/ghacc-v0.5.apk
+https://gh-proxy.com/https://github.com/WAZGZGWS/-/raw/main/ghacc-v0.7.apk
 ```
 
 ## 更新机制（0.5 起自带）
@@ -36,11 +45,11 @@ App 自己会查新版：清单就是这个仓库根上的 `ghacc-update.json`�
 
 ```json
 {
-  "versionCode": 5,
-  "versionName": "0.5",
-  "url": "https://github.com/WAZGZGWS/-/raw/main/ghacc-v0.5.apk",
+  "versionCode": 7,
+  "versionName": "0.7",
+  "url": "https://github.com/WAZGZGWS/-/raw/main/ghacc-v0.7.apk",
   "sha256": "<安装包的 sha256>",
-  "size": 107366,
+  "size": 111462,
   "changelog": "这一版改了什么"
 }
 ```
