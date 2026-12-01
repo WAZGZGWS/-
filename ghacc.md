@@ -2,17 +2,27 @@
 
 **一句话**：贴一个 GitHub 链接，它把手机能装的包取下来、下完拉起安装；下之前先说清「这是什么软件、谁做的、有什么风险、怎么装」。
 
-- 当前版本：**0.7（versionCode 7）**
-- 安装包：`ghacc-v0.7.apk`（约 109 KB）
+- 当前版本：**0.9（versionCode 9）**
+- 安装包：`ghacc-v0.9.apk`（约 113 KB）
 - 介绍视频：https://www.bilibili.com/video/BV1bz1RzNEuQ
 - 平台：Android 7.0+（minSdk 24）
 
 ## 怎么用
 
-1. 贴一个 GitHub 链接（或从别处分享过来、点「粘贴并识别」）
-2. **搜开源软件**：直接搜 GitHub 上的仓库，按星数排；搜的是开发者仓库，不是应用商店
+1. 一个框两种用法：贴 GitHub 链接就下，写关键词就搜（按钮会跟着变成「下载安装包」/「搜一下」）
+2. **搜开源软件**只列**最新版本里真的放了 APK** 的仓库——不是搜到什么就摆什么
 3. 下之前一定先弹「下载前，先看一眼」：这是什么、谁做的、有什么风险、怎么装
 4. 下完自动拉起安装器
+
+## 搜索是怎么做的（为什么不直接信搜索结果）
+
+GitHub 的搜索接口没有"这个仓库有没有安装包"这种限定词，只能搜到之后**逐个核实**（1 个仓库 = 1 次请求）。所以：
+
+- 搜索本身只发 **1 次**请求（拿 20 条），本地重排后只展示前 10
+- 核实阶段最多查 8 个，凑够 5 个能装的立刻停
+- 核实结果缓存 **24 小时**（同一个仓库一天只查一次），搜过的词缓存 **10 分钟**
+- 额度用量直接从接口的响应头读，用完了会说"还要等 X 分 Y 秒"，不盲撞
+- 判据是 release 的 `assets` 里有 `.apk`（arm64 优先）
 
 ## 它不做什么
 
@@ -23,13 +33,13 @@
 ## 怎么下
 
 ```
-https://github.com/WAZGZGWS/-/raw/main/ghacc-v0.7.apk
+https://github.com/WAZGZGWS/-/raw/main/ghacc-v0.9.apk
 ```
 
 GitHub 打不开就用镜像（同一个包）：
 
 ```
-https://gh-proxy.com/https://github.com/WAZGZGWS/-/raw/main/ghacc-v0.7.apk
+https://gh-proxy.com/https://github.com/WAZGZGWS/-/raw/main/ghacc-v0.9.apk
 ```
 
 ## 更新机制（0.5 起自带）
@@ -45,11 +55,11 @@ App 自己会查新版：清单就是这个仓库根上的 `ghacc-update.json`�
 
 ```json
 {
-  "versionCode": 7,
-  "versionName": "0.7",
-  "url": "https://github.com/WAZGZGWS/-/raw/main/ghacc-v0.7.apk",
+  "versionCode": 9,
+  "versionName": "0.9",
+  "url": "https://github.com/WAZGZGWS/-/raw/main/ghacc-v0.9.apk",
   "sha256": "<安装包的 sha256>",
-  "size": 111462,
+  "size": 115558,
   "changelog": "这一版改了什么"
 }
 ```
