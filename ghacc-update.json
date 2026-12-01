@@ -1,0 +1,9 @@
+{
+  "versionCode": 5,
+  "versionName": "0.5",
+  "url": "https://github.com/WAZGZGWS/-/raw/main/ghacc-v0.5.apk",
+  "sha256": "0b9edfeaf5e69c2967b77ef5226abf308b39f9d6b926f9ca7a5f9aa7d0afec43",
+  "size": 107366,
+  "changelog": "1. 新增「检查更新」：启动时查一次自己的新版（底部那行也随时能点），有新版本先问你\n2. 新版的包下完先算 sha256，和清单对不上就不装（防止被中间人换过）\n3. 底部加了 D己工作室 的标记，顺带显示当前版本号\n4. 修掉一个隐患：非 GitHub 的地址不再先套镜像，少等 5 个超时",
+  "date": "2026-12-01"
+}
