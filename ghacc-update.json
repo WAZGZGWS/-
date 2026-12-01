@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "0.10",
-  "url": "https://github.com/WAZGZGWS/-/raw/main/ghacc-v0.10.apk",
-  "sha256": "92b51a6451a03cfbd76bf72a92885e4e1fa123b415950266ae7bb0af5e82a1d8",
-  "size": 115558,
-  "changelog": "1. 删掉「粘贴并识别 / 热搜词」两个按钮——输入框已经能同时干这两件事\n2. 粘进来一大段文字（微信/QQ 分享那种）也能认出里面的 GitHub 链接，直接进入下载\n3. 主按钮会跟着内容变：带链接是「下载安装包」，关键词是「搜一下」\n4. 搜完自动收键盘，不再挡住结果",
+  "versionCode": 11,
+  "versionName": "0.11",
+  "url": "https://github.com/WAZGZGWS/-/raw/main/ghacc-v0.11.apk",
+  "sha256": "1c246c1bcd4fcd37b56aa832da1d3452ea8eb208c97926e6758de7111f5f8286",
+  "size": 119654,
+  "changelog": "1. 修好「第 9 个以后的软件永远查不到更新」：现在按最久没查的轮流查\n2. 旧安装包只留最近 3 个，其余连文件一起清掉（开机、下完各清一次）\n3. 输入框空着时主按钮灰掉不可点，不再装成能按\n4. 「装刚下好的」只在真有下好的包时出现；文件已被删的空记录会顺手清掉\n5. 顶部少一行、状态行缩短：同一句承诺不再说三遍",
   "date": "2026-12-01"
 }
